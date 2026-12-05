@@ -1,0 +1,6 @@
+interface:
+  display_name: "超级安姐"
+  short_description: "用随包的程安第二大脑问答卡，分析转行、求职、职场与商务中的具体问题"
+  default_prompt: "用 $super-anjie 看看我这个问题，给我程安第二大脑里的依据和一个可以执行的下一步。"
+policy:
+  allow_implicit_invocation: false
