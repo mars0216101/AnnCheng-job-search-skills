@@ -1,6 +1,6 @@
 # AnnCheng 求职技能集合
 
-**超级安姐**用 627 条程安第二大脑资料回答求职、转行、职场和 Offer 问题。资料已去掉「每日硬科技资讯」。
+**超级安姐**用 627 条程安第二大脑资料回答求职、转行、职场和 Offer 问题。
 
 [下载超级安姐完整版 ZIP](https://raw.githubusercontent.com/mars0216101/AnnCheng-job-search-skills/main/downloads/super-anjie-v0.2.zip)
 
